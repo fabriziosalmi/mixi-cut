@@ -4,14 +4,14 @@
 
 [![CI](https://github.com/fabriziosalmi/mixi-cut/actions/workflows/ci.yml/badge.svg)](https://github.com/fabriziosalmi/mixi-cut/actions/workflows/ci.yml)
 [![Docs](https://github.com/fabriziosalmi/mixi-cut/actions/workflows/docs.yml/badge.svg)](https://fabriziosalmi.github.io/mixi-cut/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-cyan.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-cyan.svg)](https://github.com/fabriziosalmi/mixi-cut/blob/main/LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org)
 
 MIXI-CUT generates stereo timecode WAV files designed to be **cut onto vinyl with a lathe**. The signal uses **3 kHz stereo quadrature** (L = sin, R = cos) with absolute position encoding (Barker-13 sync + CRC-16 + Reed-Solomon). Reference decoders in **Python, C, Rust, and JavaScript**.
 
 > *"The best timecode is the one you can cut yourself."* --- ~8 EUR per vinyl vs ~40 EUR commercial.
 
-**[Documentation](https://fabriziosalmi.github.io/mixi-cut/)** | **[Protocol Spec](PROTOCOL.md)** | **[Changelog](CHANGELOG.md)**
+**[Documentation](https://fabriziosalmi.github.io/mixi-cut/)** | **[Protocol Spec](https://github.com/fabriziosalmi/mixi-cut/blob/main/PROTOCOL.md)** | **[Changelog](https://github.com/fabriziosalmi/mixi-cut/blob/main/CHANGELOG.md)**
 
 ## Quick Start
 
@@ -228,14 +228,14 @@ Full documentation at **[fabriziosalmi.github.io/mixi-cut](https://fabriziosalmi
 
 | Document | Audience |
 |----------|----------|
-| [Protocol Spec](PROTOCOL.md) | Protocol specification (v0.3) |
-| [Cutting Guide](docs/CUTTING_GUIDE.md) | Lathe operators |
-| [DJ Guide](docs/DJ_GUIDE.md) | DJs --- setup, techniques, troubleshooting |
-| [Decoder Guide](docs/DECODER_GUIDE.md) | Developers implementing a decoder |
-| [Hardware Guide](docs/HARDWARE_GUIDE.md) | Embedded engineers (STM32/ESP32) |
-| [Comparison](docs/COMPARISON.md) | vs Serato, Traktor, RekordBox |
-| [Contributing](CONTRIBUTING.md) | Contributors |
-| [Changelog](CHANGELOG.md) | Release history |
+| [Protocol Spec](https://github.com/fabriziosalmi/mixi-cut/blob/main/PROTOCOL.md) | Protocol specification (v0.3) |
+| [Cutting Guide](https://github.com/fabriziosalmi/mixi-cut/blob/main/docs/CUTTING_GUIDE.md) | Lathe operators |
+| [DJ Guide](https://github.com/fabriziosalmi/mixi-cut/blob/main/docs/DJ_GUIDE.md) | DJs --- setup, techniques, troubleshooting |
+| [Decoder Guide](https://github.com/fabriziosalmi/mixi-cut/blob/main/docs/DECODER_GUIDE.md) | Developers implementing a decoder |
+| [Hardware Guide](https://github.com/fabriziosalmi/mixi-cut/blob/main/docs/HARDWARE_GUIDE.md) | Embedded engineers (STM32/ESP32) |
+| [Comparison](https://github.com/fabriziosalmi/mixi-cut/blob/main/docs/COMPARISON.md) | vs Serato, Traktor, RekordBox |
+| [Contributing](https://github.com/fabriziosalmi/mixi-cut/blob/main/CONTRIBUTING.md) | Contributors |
+| [Changelog](https://github.com/fabriziosalmi/mixi-cut/blob/main/CHANGELOG.md) | Release history |
 
 ## Development
 
