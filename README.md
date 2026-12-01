@@ -16,10 +16,8 @@ MIXI-CUT generates stereo timecode WAV files designed to be **cut onto vinyl wit
 ## Quick Start
 
 ```bash
-# Install (from source)
-git clone https://github.com/fabriziosalmi/mixi-cut.git
-cd mixi-cut
-pip install -e .
+# Install
+pip install mixi-cut
 
 # Generate a 15-minute DJ timecode
 mixi-cut generate --preset dj-12inch --output side_a.wav

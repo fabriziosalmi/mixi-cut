@@ -42,3 +42,11 @@ def test_readme_links_work_outside_the_repository():
 def test_release_actions_are_fixed_to_a_commit():
     uses = re.findall(r"uses: (\S+)", read(".github/workflows/release.yml"))
     assert uses and [u for u in uses if not re.search(r"@[0-9a-f]{40}$", u)] == []
+
+
+def test_pages_install_the_published_package():
+    pages = [ROOT / "README.md", *sorted((ROOT / "docs").rglob("*.md"))]
+    for page in pages:
+        if page.exists() and "node_modules" not in page.parts:
+            assert "not published on PyPI" not in page.read_text(encoding="utf-8"), page.name
+    assert re.search(r"^pip install mixi-cut$", read("README.md"), re.M)
