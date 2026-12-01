@@ -50,3 +50,11 @@ def test_pages_install_the_published_package():
         if page.exists() and "node_modules" not in page.parts:
             assert "not published on PyPI" not in page.read_text(encoding="utf-8"), page.name
     assert re.search(r"^pip install mixi-cut$", read("README.md"), re.M)
+
+
+def test_pages_do_not_claim_frame_acquisition():
+    """No decoder here acquires frames from audio: see Position Decoding in the Decoder Guide."""
+    for name in ("README.md", "docs/index.md"):
+        page = ROOT / name
+        if page.exists():
+            assert not re.search(r"frame acquisition (?:in|under)", page.read_text(encoding="utf-8"), re.I), name
