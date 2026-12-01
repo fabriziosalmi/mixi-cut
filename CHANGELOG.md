@@ -5,6 +5,20 @@ All notable changes to MIXI-CUT will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/),
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.3.3] - 2026-12-01
+
+First version published on PyPI. The generator, the verifier and the decoders are those of 0.3.2.
+
+### Changed
+- **The source distribution holds the package, its tests and its documents**: 0.3.2 also packed
+  an 11 MB test WAV, the documentation site and the CI configuration.
+- **README links are absolute**, so they also work on PyPI.
+- **Python 3.9 is tested in CI**: it was declared as supported and not tested.
+
+### Security
+- **The release workflow runs each action at a fixed commit**, checks that the tag is the version
+  of the package, and only the job that publishes can request a PyPI token.
+
 ## [0.3.2] - 2026-04-23
 
 ### Fixed

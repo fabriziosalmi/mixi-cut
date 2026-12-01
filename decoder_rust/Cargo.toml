@@ -1,6 +1,6 @@
 [package]
 name = "mixi-decoder"
-version = "0.3.2"
+version = "0.3.3"
 edition = "2021"
 description = "MIXI-CUT DVS timecode decoder — Bandpass→PLL→MassSpring pipeline"
 license = "MIT"
