@@ -17,7 +17,9 @@
 
 **Option A: Cut your own**
 ```bash
-pip install mixi-cut
+git clone https://github.com/fabriziosalmi/mixi-cut.git
+cd mixi-cut
+pip install -e .
 mixi-cut generate --preset dj-12inch --output side_a.wav
 # Send side_a.wav to a lathe cutting service
 ```

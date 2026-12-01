@@ -1,10 +1,6 @@
 # Installation
 
-## From PyPI
-
-```bash
-pip install mixi-cut
-```
+MIXI-CUT is not published on PyPI: install it from this repository.
 
 ## From source
 
