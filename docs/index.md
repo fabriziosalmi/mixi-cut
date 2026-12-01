@@ -271,8 +271,7 @@ features:
 <div class="install-section">
   <h2>Get started in seconds.</h2>
   <div class="install-code">
-    <span style="color: var(--vp-c-text-3);">$</span> git clone https://github.com/fabriziosalmi/mixi-cut.git && cd mixi-cut<br>
-    <span style="color: var(--vp-c-text-3);">$</span> pip install -e .<br>
+    <span style="color: var(--vp-c-text-3);">$</span> pip install mixi-cut<br>
     <span style="color: var(--vp-c-text-3);">$</span> mixi-cut generate --preset dj-12inch<br>
     <span style="color: var(--vp-c-text-3);">$</span> mixi-cut verify side_a.wav --strict
   </div>
