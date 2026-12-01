@@ -53,7 +53,7 @@ mixi-cut decode side_a.wav
 - **Verify** WAV files before cutting (carrier, quadrature, position encoding)
 - **Decode** with reference decoders in Python, C, Rust, JavaScript
 - **Benchmark** with 14-category stress test suite (1000 Monte Carlo simulations)
-- **Barker-13 sync** for frame acquisition in <500 ms
+- **Barker-13 sync** word at the head of every position frame. The decoders here do not acquire frames from audio yet: the position they give is a running counter ([details](https://github.com/fabriziosalmi/mixi-cut/blob/main/docs/DECODER_GUIDE.md#position-decoding))
 - **CRC-16 fast-reject** for O(1) corrupted frame detection
 - **Dual-PLL decoder** with adaptive bandwidth handoff (narrow 8% + wide 20%)
 - **3-regime brake** with exponential traction for <100 ms vinyl brake settle

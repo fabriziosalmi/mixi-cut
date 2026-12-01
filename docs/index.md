@@ -28,7 +28,7 @@ features:
   - icon: |
       <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h4l3-9 4 18 3-9h4"/><circle cx="18" cy="12" r="2"/></svg>
     title: Barker-13 Sync
-    details: "Frame acquisition in under 500 ms. Barker code autocorrelation guarantees sidelobe ratio of 1/13 --- no false lock."
+    details: "A 13-bit sync word at the head of every position frame, with a sidelobe ratio of 1/13. The decoders in this repository do not acquire frames from audio yet."
   - icon: |
       <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
     title: Velocity Subcarrier

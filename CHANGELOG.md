@@ -5,6 +5,15 @@ All notable changes to MIXI-CUT will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/),
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.3.4] - 2026-12-01
+
+The code is that of 0.3.3.
+
+### Documentation
+- **The page on PyPI installs the package from PyPI**: the one of 0.3.3 was written before it was published.
+- **The README and the documentation home no longer say that frames are acquired in under 500 ms**: no
+  decoder in this repository acquires them from audio, as the Decoder Guide says.
+
 ## [0.3.3] - 2026-12-01
 
 First version published on PyPI. The generator, the verifier and the decoders are those of 0.3.2.
