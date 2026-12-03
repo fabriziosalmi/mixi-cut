@@ -1,6 +1,6 @@
 {
   "name": "mixi-cut",
-  "version": "0.3.0",
+  "version": "0.3.4",
   "private": true,
   "description": "Open-source DVS timecode protocol for vinyl lathe cutting",
   "scripts": {
