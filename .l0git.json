@@ -1,0 +1,9 @@
+{
+  "gate_options": {
+    "large_file_tracked": {
+      "exclude_paths": [
+        "wav/mixi_timecode_v2_test60s.wav"
+      ]
+    }
+  }
+}
