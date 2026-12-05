@@ -228,6 +228,7 @@ const app = {
         // Timecode must be lossless: MP3/AAC/OGG joint-stereo perceptual coding
         // wrecks the L=sin / R=cos quadrature the decoder locks onto.
         if (!/\.(wav|flac|aif|aiff)$/i.test(file.name)) {
+            // slopless-disable-next-line VBC-080 -- the drop zone has no status line; the file is refused before anything is decoded
             alert('Use a lossless file (WAV / FLAC / AIFF).\n\n' +
                   'Lossy formats (MP3, AAC, OGG…) destroy the L/R quadrature ' +
                   'phase of the 3 kHz timecode — the decoder will not lock.');
@@ -558,8 +559,10 @@ const live = {
                 video: false,
             });
         } catch (err) {
-            alert('Could not open audio input: ' + err.message +
-                  '\n\nNeeds HTTPS (or localhost) and a granted line-in.');
+            // Live mode shows the status bar; say it there, as the mono warning does.
+            document.getElementById('file-info').textContent =
+                '⚠️ Could not open audio input: ' + err.message +
+                '. Needs HTTPS (or localhost) and a granted line-in.';
             return;
         }
 
@@ -587,6 +590,7 @@ const live = {
         this.stereoWarned = false;
         document.getElementById('btn-mic').disabled = true;
         document.getElementById('btn-mic-stop').disabled = false;
+        // slopless-disable-next-line VBC-070 -- constant markup; the only value is the AudioContext sample rate, a number
         document.getElementById('file-info').innerHTML =
             `🟢 <b>Listening</b> — ${this.ctx.sampleRate} Hz. Drop the needle on the timecode.`;
 
