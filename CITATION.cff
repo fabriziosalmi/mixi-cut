@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+type: software
+message: "If you use mixi-cut in research, benchmarks, or production documentation, please cite it as below."
+title: "mixi-cut"
+abstract: "Open-source timecode vinyl signal generator for DVS lathe cutting (MIXI-CUT protocol)"
+authors:
+  - family-names: "Salmi"
+    given-names: "Fabrizio"
+    alias: "fabriziosalmi"
+repository-code: "https://github.com/fabriziosalmi/mixi-cut"
+url: "https://github.com/fabriziosalmi/mixi-cut"
+license: "MIT"
+version: "0.3.4"
+date-released: "2026-12-01"
+keywords:
+  - "audio"
+  - "dj"
+  - "dvs"
+  - "timecode"
+  - "vinyl"
+  - "python"
+  - "audio-dsp"
+  - "music-technology"
+  - "open-source"
